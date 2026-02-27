@@ -1,0 +1,8 @@
+.idea/
+.venv/
+__pycache__/
+*.pyc
+users.json
+static/uploads/
+static/preprocessed dataset/
+model/*.h5cd
